@@ -207,7 +207,7 @@ body {
   max-width: 1040px;
   width: 100%;
   margin: 0 auto;
-  padding: 0 52px;
+  padding: 88px 52px 48px;
   display: grid;
   grid-template-columns: 1fr 420px;
   gap: 80px;
