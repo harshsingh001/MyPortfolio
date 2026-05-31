@@ -896,7 +896,7 @@ body {
 
   /* Hero */
   .hero-inner { padding-top: 72px; padding-bottom: 48px; padding-left: 20px; padding-right: 20px; }
-  .hero-name { font-size: clamp(56px, 15vw, 72px); letter-spacing: -2px; }
+  .hero-name { font-size: clamp(40px, 11vw, 56px); letter-spacing: -1.5px; }
   .hero-role-track { margin-bottom: 24px; }
   .hero-stats { gap: 14px; padding: 14px 16px; width: 100%; box-sizing: border-box; }
   .stat-num { font-size: 22px; }
